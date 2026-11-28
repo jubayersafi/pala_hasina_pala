@@ -1,0 +1,6 @@
+{
+  "name": "Rater Adhar: Lathi Chase",
+  "description": "2D nighttime stealth-chase arcade game where you patrol the neighborhood with your lathi, stop the green-sari arsonist and her shongopango, extinguish fires, and rack up high scores.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
